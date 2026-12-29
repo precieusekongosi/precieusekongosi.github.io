@@ -638,7 +638,7 @@ details.def dd{margin:0}
         <div class="diagram fit" id="mchart"></div>
         <div class="note c"><span class="mono">Que signifie 94,14 % ?</span><p>Sur l'automate, le modèle renvoie pour chaque séquence un <strong>score de confiance</strong> par classe. Pendant une séquence en fonctionnement normal, la classe « état normal » obtient 94,14 % ; en présence de défauts, ce score tombe jusqu'à 0,39 %. C'est une démonstration du comportement en conditions réelles, <strong>pas un taux de bonne classification</strong>.</p></div>
         <div class="note"><span class="mono">Entraînement et test</span><p>Après réentraînement, le modèle atteint 100 % sur les données d'entraînement. Ce chiffre ne mesure pas sa performance réelle : seules les mesures sur le jeu de test (exactitude 73,7 %, AUC 0,88) le font.</p></div>
-        <div class="shot"><figure><img src="img/metrics.jpg" alt="Métriques Edge Impulse du modèle quantifié int8 sur le jeu de test" loading="lazy"><figcaption>Métriques du modèle quantifié (int8) sur le jeu de test, Edge Impulse.</figcaption></figure><figure><img src="img/opta.jpg" alt="Moniteur série de l'Arduino Opta avec les scores de confiance par classe" loading="lazy"><figcaption>Scores de confiance renvoyés par l'Opta : état normal à 94,14 % (cadre bleu), défauts détectés (cadres jaune et rouge).</figcaption></figure></div>
+        <div class="shot"><figure><img src="./metrics.jpg" alt="Métriques Edge Impulse du modèle quantifié int8 sur le jeu de test" loading="lazy"><figcaption>Métriques du modèle quantifié (int8) sur le jeu de test, Edge Impulse.</figcaption></figure><figure><img src="./opta.jpg" alt="Moniteur série de l'Arduino Opta avec les scores de confiance par classe" loading="lazy"><figcaption>Scores de confiance renvoyés par l'Opta : état normal à 94,14 % (cadre bleu), défauts détectés (cadres jaune et rouge).</figcaption></figure></div>
         <details class="def"><summary>Définition des métriques</summary><dl>
           <dt>Exactitude</dt><dd>Part des séquences de test correctement classées.</dd>
           <dt>AUC</dt><dd>Aire sous la courbe ROC : capacité à séparer les classes, de 0,5 (hasard) à 1 (parfait).</dd>
@@ -718,7 +718,7 @@ details.def dd{margin:0}
         <div class="p"><p>Sur le jeu de test, XGBoost obtient un R² de 0,8296, devant Random Forest (0,8067). La régression linéaire (0,2205) confirme que le procédé est fortement non linéaire : c'est tout l'intérêt de la comparaison. L'objectif de 0,85 fixé au cahier des charges est approché sans être atteint.</p></div>
         <div class="diagram fit" id="pchart"></div>
         <div class="p"><p><strong>Ce que SHAP apporte.</strong> L'analyse vérifie que le modèle apprend des relations physiquement cohérentes : la température finale est le facteur dominant, favorable jusqu'à un optimum puis défavorable quand le craquage favorise le gaz ; une biomasse riche en lignine produit moins de bio-huile ; les petites particules favorisent le rendement.</p></div>
-        <div class="shot"><figure><img src="img/shap.jpg" alt="Graphique SHAP : importance des variables du modèle XGBoost" loading="lazy"><figcaption>SHAP : contribution de chaque variable au rendement prédit (figure du mémoire).</figcaption></figure><figure><img src="img/pdp.jpg" alt="Dépendances partielles du rendement selon la température, la lignine, la granulométrie et les minéraux" loading="lazy"><figcaption>Dépendances partielles : effet moyen des paramètres clés (figure du mémoire).</figcaption></figure></div>
+        <div class="shot"><figure><img src="./shap.jpg" alt="Graphique SHAP : importance des variables du modèle XGBoost" loading="lazy"><figcaption>SHAP : contribution de chaque variable au rendement prédit (figure du mémoire).</figcaption></figure><figure><img src="./pdp.jpg" alt="Dépendances partielles du rendement selon la température, la lignine, la granulométrie et les minéraux" loading="lazy"><figcaption>Dépendances partielles : effet moyen des paramètres clés (figure du mémoire).</figcaption></figure></div>
         <div class="app" aria-label="Reconstitution de l'interface PyroPredict">
           <div class="top"><i></i><i></i><i></i><span>PyroPredict · prototype local</span></div>
           <div class="tabs"><span class="on">Prédiction</span><span>Comparaison des modèles</span><span>Analyse SHAP</span><span>Dépendance partielle</span><span>Historique</span><span>Export Excel</span></div>
@@ -802,7 +802,7 @@ details.def dd{margin:0}
           <li><b>Pilotage</b><span>Cartographie fournisseurs interactive sous Power BI : implantation, classement par volume d'achats, comparaison par année.</span></li>
           <li><b>Terrain</b><span>Chantier 5S lancé à l'atelier électrique, analyse des causes profondes à l'atelier mécanique.</span></li>
         </ul>
-        <div class="shot one"><figure><img src="img/map.jpg" alt="Carte Power BI des implantations fournisseurs en France" loading="lazy"><figcaption>Tableau de bord Power BI : implantation géographique des fournisseurs (noms masqués).</figcaption></figure></div>
+        <div class="shot one"><figure><img src="./map.jpg" alt="Carte Power BI des implantations fournisseurs en France" loading="lazy"><figcaption>Tableau de bord Power BI : implantation géographique des fournisseurs (noms masqués).</figcaption></figure></div>
       </section>
       <section class="chap" id="a9" data-t="Limites"><span class="mono">9 · Limites et perspectives</span><h2>Des bases stables pour la suite</h2>
         <ul class="pts">
@@ -982,7 +982,7 @@ const CONFIG={
   linkedin:'https://www.linkedin.com/in/pr%C3%A9cieusekongosi/',
   cv:'',      /* lien public vers le CV PDF (Google Drive, OneDrive…) */
   github:'',  /* lien GitHub */
-  photo:'img/photo.jpg'    /* photo professionnelle */
+  photo:'./photo.jpg'    /* photo professionnelle */
 };
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const NS='http://www.w3.org/2000/svg';
